@@ -1,0 +1,22 @@
+:root {
+  --bg: white;
+  --text: black;
+}
+
+[data-theme="dark"] {
+  --bg: #111;
+  --text: white;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+#toggle {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+}

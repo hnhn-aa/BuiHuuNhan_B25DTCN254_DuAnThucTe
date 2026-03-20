@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+
+<script>
+let theme = localStorage.getItem("theme") || "light";
+document.documentElement.setAttribute("data-theme", theme);
+</script>
+
+<link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<button id="toggle">🌙</button>
+
+<h1>Bài viết công nghệ</h1>
+
+<p>
+Đây là bài viết demo để test theme switcher.
+</p>
+
+<img src="https://picsum.photos/600/300">
+
+<script src="./script.js"></script>
+
+</body>
+</html>
